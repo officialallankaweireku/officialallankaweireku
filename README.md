@@ -46,6 +46,6 @@ Over 12+ years, I have architected and shipped production systems for startups a
 ### Get in Touch
 
 - 🌐 **Website:** [www.allankaweireku.com](https://www.allankaweireku.com)
-- 📧 **Email:** sirallanofficial@gmail.com
+- 📧 **Email:** hello@allankaweireku.com
 - 🎥 **YouTube:** [youtube.com/@allankaweireku](https://www.youtube.com/@allankaweireku)
 - 📸 **Tech Community:** [instagram.com/officialallangram](https://www.instagram.com/officialallangram)
