@@ -1,11 +1,22 @@
-# Hi, I'm Allan Kaweireku 👋
+# Allan Kaweireku
 
-**Head of Engineering | Senior Full-Stack & Mobile Software Engineer**  
-12+ years building scalable web platforms, distributed microservices, and cross-platform mobile applications for teams across the UK, US, Germany, South Africa, and East Africa.
+**Head of Engineering · Google Developer Expert (Flutter & Dart) · AWS Certified Solutions Architect · MBA · Brand Growth Strategist**
 
-- 🏆 **Google Developer Expert (GDE)** in Flutter & Dart
-- ☁️ **AWS Certified Solutions Architect**
-- 🎤 **International Tech Conference Speaker** & Developer Educator — [340,000+ followers on Instagram](https://www.instagram.com/officialallangram) (500K+ monthly views)
+Ugandan software engineer (born in Jinja, Uganda; based between London, UK and Runda, Nairobi, Kenya) with 12+ years of experience and **300+ production platforms** delivered across the UK, European Union, United States, and Africa — both independently from scratch to finish and leading enterprise engineering teams. Currently Head of Engineering & Product Growth Lead at **BagginsHQ** (previously Product Launch & Lead Software Engineer at Gerizon UK, Senior Mobile & Flutter Developer at KR Group Corporation UK, and remote/contract engineering roles across the US, Germany, South Africa, and Kenya). Ranked **#1 most-followed software engineer in Africa** and among the **Top 10 worldwide** ([340,000+ followers](https://www.instagram.com/officialallangram), 500,000+ monthly Instagram views).
+
+---
+
+### Credentials & Education
+
+- **Certifications:** Google Developer Expert (GDE) in Flutter & Dart · AWS Certified Solutions Architect · Certified Flutter Developer
+- **MBA:** Master of Business Administration and Management — University of South Africa (UNISA), Johannesburg
+- **Uganda Schools:** Mengo Senior School · Trinity Senior School · Trinity Primary School
+
+### Speaking, Partnerships & Philanthropy
+
+- **International Speaking:** Spoken at technology gatherings across Manchester, Liverpool, Dubai, and Singapore
+- **Brand Partnerships:** Official Brand Ambassador — [Surfshark VPN](https://www.allankaweireku.com/surfshark)
+- **Philanthropy:** Quietly supports churches, hospitals, local small-scale businesses, and Ugandan farmers with seeds and fertilizers
 
 ---
 
